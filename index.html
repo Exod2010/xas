@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Feliz Cumpleaños Papá</title>
+<style>
+body{
+  margin:0;
+  overflow:hidden;
+  background:black;
+  color:#ffd700;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.stars{
+  position:fixed;
+  width:100%;
+  height:100%;
+  background-image: radial-gradient(white 1px, transparent 1px);
+  background-size: 40px 40px;
+  opacity:0.8;
+}
+.scene{
+  perspective: 400px;
+  height:100vh;
+  display:flex;
+  align-items:flex-end;
+  justify-content:center;
+}
+.crawl{
+  font-size:48px;
+  text-align:center;
+  transform-origin: 50% 100%;
+  animation: crawl 40s linear forwards;
+  max-width:900px;
+}
+@keyframes crawl{
+  0%{ transform: rotateX(20deg) translateY(100vh); }
+  100%{ transform: rotateX(25deg) translateY(-250vh); }
+}
+.end{
+  position:fixed;
+  top:50%;
+  left:50%;
+  transform:translate(-50%,-50%);
+  font-size:64px;
+  font-weight:bold;
+  text-align:center;
+  opacity:0;
+  animation: showEnd 3s ease forwards;
+  animation-delay: 42s;
+}
+</style>
+</head>
+<body>
+<div class="stars"></div>
+<div class="scene">
+  <div class="crawl">
+    <p>En un día especial en la historia de nuestra familia,</p>
+    <p>nació un hombre de mente analítica,</p>
+    <p>de carácter firme y silenciosa presencia.</p>
+    <p>No es un hombre de muchas palabras,</p>
+    <p>pero cada decisión suya ha sido una estrategia bien pensada.</p>
+    <p>Observa, analiza y comprende el mundo con calma,</p>
+    <p>como quien estudia el universo antes de actuar.</p>
+    <p>Su ejemplo no hace ruido,</p>
+    <p>pero deja huella.</p>
+    <p>Su forma de ver la vida enseña que la inteligencia</p>
+    <p>también puede ser serenidad, paciencia y claridad.</p>
+    <p>Hoy celebramos no solo un cumpleaños,</p>
+    <p>sino la mente brillante y el carácter admirable</p>
+    <p>de un padre que inspira respeto y orgullo.</p>
+  </div>
+</div>
+<div class="end">FELIZ CUMPLEAÑOS PAPÁ</div>
+</body>
+</html>
